@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LongLiveSkin MD | Asynchronous Dermatology Assessment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0066CC',
+                        secondary: '#666666',
+                        light: '#F5F5F5',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white border-b border-gray-200 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-600">LongLiveSkin MD</div>
+            <div class="flex gap-6">
+                <a href="#how-it-works" class="text-gray-600 hover:text-blue-600 text-sm">How It Works</a>
+                <a href="#faq" class="text-gray-600 hover:text-blue-600 text-sm">FAQ</a>
+                <a href="#form" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 text-sm">Start Assessment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-blue-50 to-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                Dermatologist-curated Skin Longevity Regimen at Your Fingertips
+            </h1>
+            <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                Personalized, expert skin assessments to support your skin health at every stage of life.
+            </p>
+            <button onclick="document.getElementById('form').scrollIntoView({behavior: 'smooth'})" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 shadow-lg">
+                Start Your Assessment
+            </button>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-900 text-center mb-4">How It Works</h2>
+            <p class="text-center text-gray-600 mb-16 text-lg">Simple, transparent process designed for your convenience</p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="relative">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">
+                            1
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3 text-center">Submit Skin Assessment Form</h3>
+                        <p class="text-gray-600 text-sm text-center">Complete our comprehensive intake form with your medical background, skin health risk factors, and high-quality photos.</p>
+                    </div>
+                    <div class="hidden lg:block absolute top-8 -right-4 w-8 h-1 bg-gray-300"></div>
+                </div>
+                <div class="relative">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">
+                            2
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3 text-center">Board-Certified Review</h3>
+                        <p class="text-gray-600 text-sm text-center">A board-certified dermatologist reviews your submission and assessment in detail.</p>
+                    </div>
+                    <div class="hidden lg:block absolute top-8 -right-4 w-8 h-1 bg-gray-300"></div>
+                </div>
+                <div class="relative">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">
+                            3
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3 text-center">Receive Personalized Plan</h3>
+                        <p class="text-gray-600 text-sm text-center">Get a detailed, evidence-based treatment plan tailored to your skin goals, medical history, and current treatments.</p>
+                    </div>
+                    <div class="hidden lg:block absolute top-8 -right-4 w-8 h-1 bg-gray-300"></div>
+                </div>
+                <div class="relative">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mb-4">
+                            4
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-3 text-center">Schedule Follow-Up (Optional)</h3>
+                        <p class="text-gray-600 text-sm text-center">Complete our assessment again periodically to monitor your progress and make modifications as needed.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security & Trust -->
+    <section class="py-20 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-900 text-center mb-16">Security & Trust</h2>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg border border-gray-200">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">HIPAA Compliant</h3>
+                    <p class="text-gray-600 text-sm">Your medical information is protected under federal privacy regulations.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg border border-gray-200">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Data Encryption</h3>
+                    <p class="text-gray-600 text-sm">All submissions encrypted end-to-end with enterprise-grade security.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg border border-gray-200">
+                    <h3 class="text-lg font-semibold text-gray-900 mb-2">Board-Certified Dermatologists</h3>
+                    <p class="text-gray-600 text-sm">Evaluated by licensed, board-certified dermatology specialists.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-900 text-center mb-16">Frequently Asked Questions</h2>
+
+            <div class="space-y-4" id="faq-container"></div>
+        </div>
+    </section>
+
+    <!-- Form -->
+    <section id="form" class="py-20 px-6 bg-gray-50 min-h-screen">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-900 text-center mb-2">Comprehensive Skin Assessment</h2>
+            <p class="text-center text-gray-600 mb-8">Step <span id="step-number">1</span> of 9</p>
+
+            <div class="w-full bg-gray-300 rounded-full h-2 mb-12">
+                <div id="progress-bar" class="bg-blue-600 h-2 rounded-full transition-all duration-300" style="width: 11.11%"></div>
+            </div>
+
+            <form id="intakeForm" class="bg-white rounded-lg p-8 shadow-sm border border-gray-200" onsubmit="handleFormSubmit(event)">
+                <!-- Step 1: Contact Information -->
+                <div id="step-1" class="step-content space-y-6">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Contact Information</h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" name="firstName" placeholder="First Name *" required class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" />
+                        <input type="text" name="lastName" placeholder="Last Name *" required class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" />
+                    </div>
+                    <input type="email" name="email" placeholder="Email *" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" />
+                    <input type="tel" name="phone" placeholder="Phone (Optional)" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-600" />
+                </div>
+
+                <!-- Steps 2-9 would be added here -->
+                <div id="steps-2-9" style="display: none;">
+                    <p class="text-gray-600">Multi-step form continues...</p>
+                </div>
+
+                <!-- Navigation -->
+                <div class="flex justify-between mt-8 pt-6 border-t">
+                    <button type="button" id="backBtn" onclick="previousStep()" class="px-6 py-2 border border-gray-300 rounded-lg text-gray-900 font-semibold hover:bg-gray-50">
+                        Back
+                    </button>
+                    <button type="button" id="nextBtn" onclick="nextStep()" class="px-6 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                        Next
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-6 text-center text-sm">
+        <p>© 2026 LongLiveSkin MD. All rights reserved. HIPAA Compliant.</p>
+    </footer>
+
+    <script>
+        let currentStep = 1;
+
+        function nextStep() {
+            if (currentStep < 9) {
+                currentStep++;
+                updateProgress();
+            }
+        }
+
+        function previousStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                updateProgress();
+            }
+        }
+
+        function updateProgress() {
+            document.getElementById('step-number').textContent = currentStep;
+            const percentage = (currentStep / 9) * 100;
+            document.getElementById('progress-bar').style.width = percentage + '%';
+
+            // Hide back button on first step
+            document.getElementById('backBtn').style.display = currentStep === 1 ? 'none' : 'block';
+
+            // Change next button to submit on last step
+            const nextBtn = document.getElementById('nextBtn');
+            if (currentStep === 9) {
+                nextBtn.textContent = 'Submit Assessment';
+                nextBtn.type = 'submit';
+            } else {
+                nextBtn.textContent = 'Next';
+                nextBtn.type = 'button';
+            }
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            alert('Assessment submitted successfully! A board-certified dermatologist will review your submission within 24-48 hours.');
+            document.getElementById('intakeForm').reset();
+            currentStep = 1;
+            updateProgress();
+        }
+
+        // Initialize FAQ
+        const faqs = [
+            {
+                question: 'Who will evaluate my assessment?',
+                answer: 'Your submission will be reviewed by a board-certified dermatologist. All assessments are conducted under proper medical supervision.'
+            },
+            {
+                question: 'How long does the process take?',
+                answer: 'Most assessments are completed within 24-48 hours of submission. You\'ll receive your personalized treatment plan via email with clear next steps and recommendations.'
+            },
+            {
+                question: 'Is my information private and secure?',
+                answer: 'Yes. All submissions are HIPAA-compliant and encrypted end-to-end. Your medical history and photos are never shared with third parties and are stored on secure, enterprise-grade servers.'
+            },
+            {
+                question: 'Do I need to have a live consultation?',
+                answer: 'No. The asynchronous assessment is complete on its own. However, if you have questions about your plan or want to discuss advanced treatment options, you can have an optional follow-up teleconsult.'
+            },
+            {
+                question: 'What should I include in my photos?',
+                answer: 'Generally, we need clear, well-lit photos of your face from multiple angles (frontal, profile, and three-quarter views).'
+            },
+            {
+                question: 'What if I have medical questions during the process?',
+                answer: 'You\'ll have the option to request a follow-up teleconsult. For urgent medical questions, we provide resources and guidance on when to seek immediate care.'
+            },
+            {
+                question: 'Can I update my information after submitting?',
+                answer: 'Yes. If your situation changes or you need to add information, you can contact support and resubmit an updated assessment before the dermatologist begins their review.'
+            },
+            {
+                question: 'Is this available in my state?',
+                answer: 'We currently serve patients nationwide. Some state-specific regulations may apply. You\'ll be notified during the intake process if there are any restrictions in your location.'
+            }
+        ];
+
+        const faqContainer = document.getElementById('faq-container');
+        faqs.forEach((faq, idx) => {
+            const faqDiv = document.createElement('div');
+            faqDiv.className = 'border border-gray-200 rounded-lg overflow-hidden';
+            faqDiv.innerHTML = `
+                <button onclick="toggleFAQ(${idx})" class="w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 flex justify-between items-center">
+                    ${faq.question}
+                    <span class="text-blue-600 text-2xl" id="faq-toggle-${idx}">+</span>
+                </button>
+                <div id="faq-answer-${idx}" style="display: none;" class="px-6 py-4 bg-white border-t border-gray-200 text-gray-600">
+                    ${faq.answer}
+                </div>
+            `;
+            faqContainer.appendChild(faqDiv);
+        });
+
+        function toggleFAQ(idx) {
+            const answer = document.getElementById(`faq-answer-${idx}`);
+            const toggle = document.getElementById(`faq-toggle-${idx}`);
+            if (answer.style.display === 'none') {
+                answer.style.display = 'block';
+                toggle.textContent = '−';
+            } else {
+                answer.style.display = 'none';
+                toggle.textContent = '+';
+            }
+        }
+
+        // Initialize
+        updateProgress();
+    </script>
+</body>
+</html>
